@@ -114,8 +114,11 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 - Video: screen content is the target; camera footage is ~35.9 % (x264rgb wins).
 - PHOTON: the speedup comes with **destroyed recall of isolated needles**
   (cos vs ground truth 0.0251–0.1129).
-- `xeno-zcomp`: the codec core is verified, the **kernel module is not implemented**.
+- `xeno-zcomp`: the codec core is verified; the crypto-scomp kernel module builds, and the zram backend is written but **not yet load-tested** against the running 6.18 kernel.
 - `xpv4-grain-audio` is granular audio research, not a lossless music codec.
+- ZipNN: on Qwen2.5-0.5B the ratio ties (0.6664 vs 0.6661) but XENO compresses
+  **~5.6× slower** (53.3 vs 296.6 MB/s), per
+  `experiments/docs/I-04-zipnn-result.md`.
 - `llama.cpp` hook: prefill parity, but generation `tg128` is **0.41×**.
 
 ## What is not done yet

@@ -10,7 +10,7 @@ Ranked by value / feasibility. Status is honest: `shipped`, `next`, `blocked`,
 | 3 | CI validating the hub | Links and files must not rot | **shipped** in this commit (`.github/workflows/validate.yml`) | this repo |
 | 4 | Kernel module for `zcomp` | The codec is verified, the glue is not written | **partial** 2026-12-17: `xeno_zcomp_kernel.c` registers a crypto scomp `xeno`; builds against Ubuntu 6.8 headers (`xeno_zcomp_kernel.ko`), **not load-tested** | `xeno-zcomp/` |
 | 5 | Real-time video player | The current player is a reference decoder, not playback | **slice** 2026-12-17: `--realtime` drop-to-pace mode; decode-only 60.6 fps at 640×480, live encode 24.8 fps | `xeno-video/video/player.py` |
-| 6 | Dedicated lossless audio codec | Grain audio is lossy by design; the general CLI does wav at ~92.6% | **prototype** 2026-12-17: `tools/xeno_audio.c` (fixed + LPC); bit-exact, 34.01% vs 92.87% raw on `reference.wav`, but 64.17% vs FLAC 49.00% on real audio (loses to FLAC) | `XENO-2765/tools/xeno_audio.c` |
+| 6 | Dedicated lossless audio codec | Grain audio is lossy by design; the general CLI does wav at ~92.6% | **prototype, beats FLAC** 2026-12-17: `tools/xeno_audio.c` (fixed + LPC-32 + partitioned Rice); bit-exact, **wins 7/8 real files** (47.20% vs 49.00% on `test2.wav`), loses 0.27 pt on whisper `1.wav` | `XENO-2765/tools/xeno_audio.c` |
 | 7 | PHOTON: needle recall | Coarse pooling destroys isolated-needle recall (cos 0.0251–0.1129) | **research** | `xeno-photon/PAPER.md` |
 | 8 | Cross-size KV bridge | Honest negative on 0.5B → 1.5B | **negative** (documented) | `XENO-2765/README.md` |
 | 9 | `llama.cpp` generation speed | Prefill parity, but `tg128` is 0.41× | **research** | `XENO-2765/README.md` |
