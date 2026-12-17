@@ -2,6 +2,14 @@
 
 All notable changes to this showcase.
 
+## 0.3.0 — 2026-12-17
+
+- Codec extracted to `xeno-zcomp/xt_tans.h`, shared by the kernel module and
+  `xt_tans_test.c`: userspace proof ALL PASS on 5 corpora + edge sizes.
+- `xeno_audio` gains LPC (Levinson-Durbin): real audio 64.17% (was 66.09%);
+  split-plane residuals tried and reverted (worse).
+- Hub verified: CI green, GitHub Pages built.
+
 ## 0.2.0 — 2026-12-17
 
 - Roadmap items 4–6 worked on: `zcomp` kernel module (builds, not loaded),
