@@ -136,6 +136,9 @@
   .st.blocked { color: var(--warn); border-color: rgba(210,153,34,.45); background: rgba(210,153,34,.08); }
   .st.research { color: var(--accent3); border-color: rgba(210,168,255,.45); background: rgba(210,168,255,.08); }
   .st.neg { color: var(--muted); border-color: var(--line); background: rgba(139,148,158,.06); }
+  .st.partial { color: var(--warn); border-color: rgba(210,153,34,.45); background: rgba(210,153,34,.08); }
+  .st.slice { color: var(--accent2); border-color: rgba(88,166,255,.45); background: rgba(88,166,255,.08); }
+  .st.proto { color: var(--accent3); border-color: rgba(210,168,255,.45); background: rgba(210,168,255,.08); }
 
   footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 34px 0 60px; color: var(--muted); font-size: 13px; }
   footer .mono { color: var(--accent); }
@@ -287,9 +290,9 @@ aller-retour : <span class="ok">OK bit-exact</span> | ratio <span class="num">11
       <li><span class="n">01</span> Reproducible CLI from source <span class="st ok">shipped</span></li>
       <li><span class="n">02</span> One public hub (README + page) <span class="st ok">shipped</span></li>
       <li><span class="n">03</span> CI validating the hub <span class="st ok">shipped</span></li>
-      <li><span class="n">04</span> Kernel module for <code>zcomp</code> <span class="st blocked">blocked</span></li>
-      <li><span class="n">05</span> Real-time video player <span class="st next">next</span></li>
-      <li><span class="n">06</span> Dedicated lossless audio codec <span class="st next">next</span></li>
+      <li><span class="n">04</span> Kernel module for <code>zcomp</code> <span class="st partial">partial</span></li>
+      <li><span class="n">05</span> Real-time video player <span class="st slice">slice</span></li>
+      <li><span class="n">06</span> Dedicated lossless audio codec <span class="st proto">prototype</span></li>
       <li><span class="n">07</span> PHOTON: needle recall <span class="st research">research</span></li>
       <li><span class="n">08</span> Cross-size KV bridge <span class="st neg">negative</span></li>
       <li><span class="n">09</span> llama.cpp generation speed <span class="st research">research</span></li>

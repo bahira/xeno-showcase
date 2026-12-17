@@ -121,11 +121,13 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 ## What is not done yet
 
 The gaps, kept visible instead of hidden, with their status: see
-[`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing). Short version:
-kernel glue for `zcomp` is blocked; real-time video player and a dedicated
-lossless audio codec are next; PHOTON needle recall and `llama.cpp` generation
-speed are research; cross-size KV bridge and large-batch WMMA decode are
-documented negatives.
+[`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing) and
+[`docs/BUILT-2026-12-17.md`](docs/BUILT-2026-12-17.md) for the latest work.
+Short version: the `zcomp` kernel module now builds but is not load-tested;
+the real-time player has its drop-to-pace slice; the lossless audio prototype
+is bit-exact but still loses to FLAC on real audio. PHOTON needle recall and
+`llama.cpp` generation speed are research; cross-size KV bridge and large-batch
+WMMA decode are documented negatives.
 
 ## License
 
