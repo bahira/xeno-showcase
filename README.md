@@ -9,6 +9,9 @@ search, and a transparent compressed filesystem, in C99 / SIMD / CUDA.
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![C99](https://img.shields.io/badge/C-C99-blue.svg)]()
 [![PyPI](https://img.shields.io/badge/PyPI-xenocodec-3fb950.svg)](https://pypi.org/project/xenocodec/)
+[![validate](https://github.com/bahira/xeno-showcase/actions/workflows/validate.yml/badge.svg)](https://github.com/bahira/xeno-showcase/actions/workflows/validate.yml)
+
+**Page:** [bahira.github.io/xeno-showcase](https://bahira.github.io/xeno-showcase/)
 
 ![XENO showcase](assets/hero.svg)
 
@@ -117,10 +120,12 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 
 ## What is not done yet
 
-The gaps, kept visible instead of hidden: kernel glue for `zcomp`; real-time
-video player; PHOTON needle recall; lossless grain audio (the 16:1 path is
-lossy by design); cross-size KV bridge (honest negative on 0.5B → 1.5B); fused
-WMMA decode at large batch (0.14× vs cuBLAS on T4).
+The gaps, kept visible instead of hidden, with their status: see
+[`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing). Short version:
+kernel glue for `zcomp` is blocked; real-time video player and a dedicated
+lossless audio codec are next; PHOTON needle recall and `llama.cpp` generation
+speed are research; cross-size KV bridge and large-batch WMMA decode are
+documented negatives.
 
 ## License
 

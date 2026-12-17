@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: XENO
+message: "If you use XENO, cite it as below."
+type: software
+authors:
+  - family-names: Abdel-Aal
+    given-names: Romain
+date-released: 2026-12-17
+license: MIT
+url: "https://github.com/bahira/xeno-showcase"
+repository-code: "https://github.com/bahira/xeno-showcase"
+abstract: >-
+  Bit-exact lossless compression, exact compressed-domain search and a
+  transparent compressed filesystem. memcmp == 0 or it is not claimed.
+keywords:
+  - lossless compression
+  - bf16
+  - entropy coding
+  - exact search
+  - compressed filesystem

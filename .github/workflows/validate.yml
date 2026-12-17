@@ -1,0 +1,40 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files and local links
+        run: |
+          python - <<'EOF'
+          import pathlib, re, sys
+
+          root = pathlib.Path('.')
+          required = ['README.md', 'index.html', 'LICENSE', 'docs/VERIFIED.md', 'docs/ROADMAP.md']
+          missing = [f for f in required if not (root / f).exists()]
+
+          for name in ['README.md', 'index.html']:
+              text = (root / name).read_text(encoding='utf-8')
+              if name.endswith('.md'):
+                  links = re.findall(r'\]\(([^)\s]+)\)', text)
+              else:
+                  links = re.findall(r'(?:href|src)="([^"]+)"', text)
+              for link in links:
+                  if link.startswith(('http://', 'https://', 'mailto:', '#', '//')):
+                      continue
+                  target = link.split('#')[0].split('?')[0]
+                  if target and not (root / target).exists():
+                      missing.append(f'{name} -> {link}')
+
+          if missing:
+              print('Missing or broken:')
+              for m in missing:
+                  print(' -', m)
+              sys.exit(1)
+          print('All required files and local links resolve.')
+          EOF
