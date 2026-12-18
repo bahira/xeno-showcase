@@ -9,10 +9,11 @@ All notable changes to this showcase.
   889.9 MiB peak, run 50366477355) and the XENO llama.cpp hooks compile
   check (bahira/xeno run 50361264807).
 - Numbers table: CI-sourced row for the GF(2) repair tool (`xeno_repair`:
-  4 holes x 256 candidates = 4.29e9 combinations recovered in 0.634 ms,
-  memcmp-exact, ASan/UBSan clean) and PTE adapters over a 0444 weight file
-  (0 weight bytes modified, 5.82 us hot-switch) - bahira/xeno silicon CI
-  run 50372276053.
+  4 holes x 256 candidates = 4.29e9 combinations recovered from a surviving
+  CRC32 + SHA-256 in 1.24 ms, memcmp-exact, a false CRC preimage rejected by
+  the built-in SHA-256, ASan/UBSan clean) and PTE adapters over a 0444 weight
+  file (0 weight bytes modified, 5.8-7.1 us hot-switch) - bahira/xeno silicon
+  CI run 50373860521.
 
 ## 0.3.0 — 2026-12-17
 
