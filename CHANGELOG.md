@@ -4,6 +4,12 @@ All notable changes to this showcase.
 
 ## Unreleased
 
+- Docs: Top 10 must-haves (integrity tools) implemented and CI-measured -
+  `docs/TOP10-INTEGRITY-2026-12-18.md`. One numbers-table row, CI-sourced:
+  erasure coding, self-verifying archive, sealed stream, Merkle proofs, XN27
+  quota guard, split/join, dedup store + GC, byte-shuffle, all ASAN+UBSAN
+  clean and XN27 bit-identical across gcc -O0/-O2/-O3 + clang -O2
+  (bahira/xeno integrity CI run 50386917681).
 - Numbers table: two CI-sourced rows - XPv4 attention reproduced by the
   xeno-photon `reproduce` workflow (371.1x at 1M, 17,997 q/s batch B=16,
   889.9 MiB peak, run 50366477355) and the XENO llama.cpp hooks compile
