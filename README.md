@@ -109,12 +109,15 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 
 - On 3 small files the CLI was **larger than miniz-9** (0.91x / 0.92x / 0.86x in
   `xeno/README.md`); on a 37 KB text it wins (1.04× here). It is file-dependent.
-- A v7 block can expand to **~2.25×** in the worst case; size buffers accordingly.
+- A bare v7 block can expand to **~2.25×** in the worst case; the framed format
+  avoids it by picking the smallest of {v7, v7e, raw} per block.
 - BF16 compression is lossless on BF16 bits; float32 → BF16 is a projection.
 - Video: screen content is the target; camera footage is ~35.9 % (x264rgb wins).
 - PHOTON: the speedup comes with **destroyed recall of isolated needles**
   (cos vs ground truth 0.0251–0.1129).
-- `xeno-zcomp`: the codec core is verified; the crypto-scomp kernel module builds, and the zram backend is written but **not yet load-tested** against the running 6.18 kernel.
+- `xeno-zcomp`: the codec core is verified; `xeno` registers as a zram compressor
+  and round-trips bit-exactly in a QEMU boot of our kernel (CI-reproduced), but the
+  running WSL 6.18 kernel refuses out-of-tree modules on modversion CRCs.
 - `xpv4-grain-audio` is granular audio research, not a lossless music codec.
 - ZipNN: on Qwen2.5-0.5B the ratio ties (0.6664 vs 0.6661) but XENO compresses
   **~5.6× slower** (53.3 vs 296.6 MB/s), per
@@ -125,12 +128,12 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 
 The gaps, kept visible instead of hidden, with their status: see
 [`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing) and
-[`docs/BUILT-2026-12-17.md`](docs/BUILT-2026-12-17.md) for the latest work.
-Short version: the `zcomp` kernel module now builds but is not load-tested;
-the real-time player has its drop-to-pace slice; the lossless audio prototype
-is bit-exact but still loses to FLAC on real audio. PHOTON needle recall and
-`llama.cpp` generation speed are research; cross-size KV bridge and large-batch
-WMMA decode are documented negatives.
+[`docs/BUILT-2026-12-18.md`](docs/BUILT-2026-12-18.md) for the latest work.
+Short version: the `zram` backend is proven in a VM (bit-exact round-trip, reproduced
+in CI) but not loadable in the running WSL kernel; the real-time player has its
+drop-to-pace slice; the lossless audio prototype is bit-exact but still loses to FLAC
+on real audio. PHOTON needle recall and `llama.cpp` generation speed are research;
+cross-size KV bridge and large-batch WMMA decode are documented negatives.
 
 ## License
 

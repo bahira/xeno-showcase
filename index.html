@@ -274,11 +274,11 @@ aller-retour : <span class="ok">OK bit-exact</span> | ratio <span class="num">11
     <p class="sub reveal">Kept visible on purpose. A codec that hides its failures is not a codec.</p>
     <ul class="limits reveal">
       <li><b>Small files can lose to deflate.</b> On 3 small files the CLI was larger than miniz-9 (0.91x / 0.92x / 0.86x); on a 37 KB text it wins 1.04×. File-dependent.</li>
-      <li><b>Worst case is expansion.</b> A v7 block can grow to ~2.25×; buffers must be sized on the worst case.</li>
+      <li><b>Worst case is expansion.</b> A bare v7 block can grow to ~2.25× (the framed format picks the smallest of {v7, v7e, raw}, so containers do not expand past raw+header).</li>
       <li><b>BF16 is not FP32.</b> Compression is lossless on BF16 bits; float32 → BF16 is a projection.</li>
       <li><b>Video: screen yes, camera no.</b> Camera footage is ~35.9% (x264rgb wins on pans).</li>
       <li><b>PHOTON trades recall.</b> Coarse pooling destroys isolated-needle recall (cos 0.0251–0.1129).</li>
-      <li><b>zcomp kernel glue is missing.</b> The codec core is verified; the module is not implemented.</li>
+      <li><b>zram: proven in a VM, not loaded in yours.</b> <code>xeno</code> registers as a zram compressor and round-trips bit-exactly in a QEMU boot of our kernel (CI-reproduced), but the running WSL kernel refuses out-of-tree modules on modversion CRCs.</li>
       <li><b>Grain audio is not a music codec.</b> The 16:1 path is lossy by design.</li>
       <li><b>llama.cpp generation is slower.</b> Prefill parity, but tg128 at 0.41×.</li>
     </ul>
