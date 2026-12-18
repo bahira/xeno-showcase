@@ -127,8 +127,9 @@ xeno r weights.bf16  # Unified-4K BF16 routing, bit-exact check, writes nothing
 ## What is not done yet
 
 The gaps, kept visible instead of hidden, with their status: see
-[`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing) and
-[`docs/BUILT-2026-12-18.md`](docs/BUILT-2026-12-18.md) for the latest work.
+[`docs/ROADMAP.md`](docs/ROADMAP.md) (top 10 must-have & missing),
+[`docs/TOP10-NEXT-2026-12-18.md`](docs/TOP10-NEXT-2026-12-18.md) (10 new bets with
+gates) and [`docs/BUILT-2026-12-18.md`](docs/BUILT-2026-12-18.md) for the latest work.
 Short version: the `zram` backend is proven in a VM (bit-exact round-trip, reproduced
 in CI) but not loadable in the running WSL kernel; the real-time player has its
 drop-to-pace slice; the lossless audio prototype is bit-exact but still loses to FLAC
