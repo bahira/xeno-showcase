@@ -2,6 +2,13 @@
 
 All notable changes to this showcase.
 
+## Unreleased
+
+- Numbers table: two CI-sourced rows - XPv4 attention reproduced by the
+  xeno-photon `reproduce` workflow (371.1x at 1M, 17,997 q/s batch B=16,
+  889.9 MiB peak, run 50366477355) and the XENO llama.cpp hooks compile
+  check (bahira/xeno run 50361264807).
+
 ## 0.3.0 — 2026-12-17
 
 - Codec extracted to `xeno-zcomp/xt_tans.h`, shared by the kernel module and
