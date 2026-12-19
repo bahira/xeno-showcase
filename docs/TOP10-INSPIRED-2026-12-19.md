@@ -138,8 +138,23 @@ raw output, or it does not ship.
 - **Effort:** S. **Risk:** the integration pins an older ggml layout - the patch may
   not apply cleanly.
 
-## Ranking by value / feasibility
+## Status (2026-12-19)
 
+- **#1 certified gate:** ported to `xeno/scripts/certified_gate.py` (dependency-free
+  worst-case certificate + bootstrap); demo certifies both clear wins and never the
+  noise regime. Calibration coverage on real claims still unmeasured.
+- **#2 power table:** done - `xeno/scripts/power.py` reproduces the published table
+  (n=8 -> 0.1% at 20%, n=40 -> 83.8%).
+- **#3 controls:** partial - the codec determinism control (two runs identical) runs
+  in CI; noise-floor and permutation controls still need a model.
+- **#4 generated docs:** done - `xeno/docs/data/CLAIMS.md` is generated from the
+  manifests and CI fails on drift.
+- **#5/#6 XPv4:** re-measured in CI (run 50413302861): int8-only stays 4/16 at every
+  T, quality (cos, dlogZ) is invariant in T; the election fix itself is not ported yet.
+- **#7 ratio model:** data refreshed by CI run 50413306956 - 28 sources, mean 0.7230
+  (bf16 0.6906, fp16 raw 0.8726 with a 1.0005 expansion, fp16->bf16 0.6219).
+
+## Ranking by value / feasibility
 1. **Do now (S):** #2 power table, #3 controls, #6 two-dataset rule, #7 ratio model -
    cheap, and they harden every future claim.
 2. **Next (S/M):** #1 certified gate, #5 XPv4 election, #8 baseline parity, #10 pshufb.
