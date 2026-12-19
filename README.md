@@ -52,6 +52,7 @@ Quoted from repository documents, not reproduced here. Each row names its source
 | 20-qubit Hadamard circuit: **1.5 KiB** of compressed state vs 8 MiB | `xeno-repos/xeno-quantum/README.md` |
 | `XENO-ROCS` **205.0×**, `XENO-SHARPE` **78.2×**, `XENO-OMP` **11.3×**, 100 % exact (8/8) | `XENOCODEX/xenocodex.txt` |
 | `XENO-LAST-AUDIO` (4.37 h): checkpoints **211,269 → 128 (1,650×)**, cos 0.99997 (8/8) | `XENOCODEX/xenocodex.txt` |
+| Integrity toolkit, CI-reproduced: K-of-N erasure coding (**1,000,000 B rebuilt from 4/6 shards**, heal after 2 corrupted shards), self-verifying archive (**74.47 %**), seekable sealed stream with exact search, Merkle **multiproof** (11 shared nodes for 3 leaves vs 12 separate siblings), dedup **delta patch 348 B for a 322,700 B revision (0.11 %)**, allocation-failure injection over **11 tools with 0 crash / 0 leaks**, portable verifier without SIMD | bahira/xeno integrity CI #50417542456 |
 
 ## What it is
 
