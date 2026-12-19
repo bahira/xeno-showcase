@@ -4,6 +4,13 @@ All notable changes to this showcase.
 
 ## Unreleased
 
+- Docs: Top 10 #2 (multiproof, vdiff, probe, mini, log, OOM injection, stream
+  search, ec heal) and a 25-idea follow-up list - `docs/TOP10-MUSTHAVES-2-2026-12-19.md`,
+  `docs/TOP25-NEXT-2026-12-19.md`. One numbers-table row, CI-sourced:
+  integrity run 50415159615 (multiproof 11 shared nodes for 3 leaves, heal
+  42/84 K-subsets after 2 corrupted shards, 348 B delta patch for 322,700 B,
+  allocation-failure injection over 11 tools with 0 crash/0 leaks, portable
+  verifier without SIMD).
 - Docs: Top 10 must-haves (integrity tools) implemented and CI-measured -
   `docs/TOP10-INTEGRITY-2026-12-18.md`. One numbers-table row, CI-sourced:
   erasure coding, self-verifying archive, sealed stream, Merkle proofs, XN27
