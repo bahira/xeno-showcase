@@ -153,6 +153,9 @@ raw output, or it does not ship.
   T, quality (cos, dlogZ) is invariant in T; the election fix itself is not ported yet.
 - **#7 ratio model:** data refreshed by CI run 50413306956 - 28 sources, mean 0.7230
   (bf16 0.6906, fp16 raw 0.8726 with a 1.0005 expansion, fp16->bf16 0.6219).
+- **#9 Q6 audit:** measured (`xeno/docs/Q6-AUDIT-2026-12-19.md`) - the 3e+2m
+  redistribution is worse (29.4% vs 11.8% mean relative L2, escapes x100); the
+  4e+1m split is documented as the better trade-off.
 
 ## Ranking by value / feasibility
 1. **Do now (S):** #2 power table, #3 controls, #6 two-dataset rule, #7 ratio model -
