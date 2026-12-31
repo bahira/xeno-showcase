@@ -114,7 +114,7 @@ See [`docs/ROADMAP.md`](docs/ROADMAP.md), [`docs/TOP10-NEXT-2026-12-18.md`](docs
 | :--- | :--- | :--- |
 | **[`bahira/bahira.github.io`](https://github.com/bahira/bahira.github.io)** | Central Silicon Studio Hub (14 zero-import WASMs) | **[bahira.github.io](https://bahira.github.io/)** |
 | **[`bahira/xeno`](https://github.com/bahira/xeno)** | Lossless `BF16`, `DS41-Fast`, `SimpleLoop` `LoopKV`, CUDA *(incl. archived `xeno-u`)* | **[bahira.github.io/xeno](https://bahira.github.io/xeno/)** |
-| **[`bahira/xeno-lang`](https://github.com/bahira/xeno-lang)** | `XL v1.6.0` (`@packed`, `@warp_reduce`, `@kulisch`, `--cuda-graph`, `wasm32`) | **[bahira.github.io/xeno-lang](https://bahira.github.io/xeno-lang/)** |
+| **[`bahira/xeno-lang`](https://github.com/bahira/xeno-lang)** | `XL v2.4.0` (`XENO-MIND`, `xl-mind` CLI/MCP, `Q8H-VNNI`, `xlvks-v2`, `14.6 KiB` 0-import WASM PoT v2) | **[bahira.github.io/xeno-lang](https://bahira.github.io/xeno-lang/)** · **[PoT v2 Demo](https://bahira.github.io/xeno-lang/xeno_mind_demo.html)** |
 | **[`bahira/xeno-osfs`](https://github.com/bahira/xeno-osfs)** | Transparent VFS (`LD_PRELOAD` / Win32 IAT) & `XVM v1`–`v6` | **[bahira.github.io/xeno-osfs](https://bahira.github.io/xeno-osfs/)** |
 | **[`bahira/SpearVM`](https://github.com/bahira/SpearVM)** | CPU SIMD math, `SPUR-TERNLOG` W^X JIT, DFlash2 & LFlash | **[bahira.github.io/SpearVM](https://bahira.github.io/SpearVM/)** |
 | **[`bahira/xeno-browser`](https://github.com/bahira/xeno-browser)** | Auto-hybrid browser, `PDF-SHIELD`, `GSUB-SHIELD`, `XMVP` | **[bahira.github.io/xeno-browser](https://bahira.github.io/xeno-browser/)** |
