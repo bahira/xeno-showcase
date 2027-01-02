@@ -6,9 +6,9 @@ verified here.
 
 ## Environment
 
-- Binary: `C:\Users\Yuri\Documents\xen0\build\codec\xeno.exe`
+- Binary: `%USERPROFILE%\Documents\xen0\build\codec\xeno.exe`
 - Size: 210,549 B · SHA256 `F82D89B10C4C1AB49D63D06390ACBF88703C8D1F678562CB2455D39D7963B030`
-- Rebuild from `XENO-2765` sources (gcc 15.2 MinGW, `-DUNIFIED4K_LIB`): `BUILD OK`,
+- Rebuild from `xeno` (formerly `XENO-2765`) sources (gcc 15.2 MinGW, `-DUNIFIED4K_LIB`): `BUILD OK`,
   same ratios and same Unified-4K result as the shipped binary. Decode throughput
   differed (0.9 vs 19.0 MiB/s): ratios transfer, speeds do not.
 
